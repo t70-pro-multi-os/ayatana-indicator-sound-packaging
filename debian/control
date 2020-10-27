@@ -59,3 +59,7 @@ Description: Ayatana Indicator for managing system sound
  Ayatana Indicator Sound provides easy control of the PulseAudio sound
  daemon, and integrates well with media players that support the Mpris
  protocol.
+ .
+ Ayatana Indicators are only available on desktop environments that
+ provide a renderer for system indicators (such as MATE, XFCE, Lomiri,
+ etc.).
