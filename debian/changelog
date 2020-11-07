@@ -1,3 +1,12 @@
+ayatana-indicator-sound (0.8.1-2) unstable; urgency=medium
+
+  * debian/control:
+    + Add Debian UBports Team to Uploaders: field.
+    + Mention desktop envs that support system indicators in LONG_DESCRIPTION.
+    + Fix Vcs-*: URLs (wrong repo).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sat, 07 Nov 2020 15:07:48 +0100
+
 ayatana-indicator-sound (0.8.1-1) unstable; urgency=medium
 
   * New upstream release.
