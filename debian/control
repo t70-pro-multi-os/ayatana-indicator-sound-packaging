@@ -36,7 +36,7 @@ Build-Depends: debhelper-compat (= 13),
                systemd [linux-any],
 Standards-Version: 4.5.0
 Rules-Requires-Root: no
-Homepage: https://github.com/ArcticaProject/ayatana-indicator-sound
+Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound
 Vcs-Git: https://salsa.debian.org/debian-ayatana-team/ayatana-indicator-sound.git
 Vcs-Browser: https://salsa.debian.org/debian-edu-ayatana-team/ayatana-indicator-sound
 
