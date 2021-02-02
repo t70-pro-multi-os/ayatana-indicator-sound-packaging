@@ -1,3 +1,9 @@
+ayatana-indicator-sound (0.8.2-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 02 Feb 2021 19:52:10 +0100
+
 ayatana-indicator-sound (0.8.1-2) unstable; urgency=medium
 
   * debian/control:
