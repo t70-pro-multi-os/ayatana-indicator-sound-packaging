@@ -1,0 +1,31 @@
+From 5910f3b99838006a4ffb882924900338854f5d13 Mon Sep 17 00:00:00 2001
+From: Robert Tari <robert@tari.in>
+Date: Tue, 19 Oct 2021 02:27:28 +0200
+Subject: [PATCH] Fix undefined VALA_EXTERN
+
+Signed-off-by: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+---
+ src/CMakeLists.txt   | 1 +
+ tests/CMakeLists.txt | 1 +
+ 2 files changed, 2 insertions(+)
+
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -296,6 +296,7 @@
+ add_definitions(
+   -w
+   -DG_LOG_DOMAIN="ayatana-indicator-sound"
++  -DVALA_EXTERN=extern
+ )
+ 
+ add_library(
+--- a/tests/CMakeLists.txt
++++ b/tests/CMakeLists.txt
+@@ -127,6 +127,7 @@
+ 
+ add_definitions(
+     -Wno-unused-but-set-variable
++    -DVALA_EXTERN=extern
+ )
+ 
+ add_library(
