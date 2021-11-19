@@ -4,6 +4,12 @@ NULL =
 
 export DPKG_GENSYMBOLS_CHECK_LEVEL=4
 
+DEB_CMAKE_EXTRA_FLAGS = \
+    -DCMAKE_INSTALL_LOCALSTATEDIR="/var" \
+    -DENABLE_TESTS=ON \
+    -DENABLE_COVERAGE=OFF \
+    $(NULL)
+
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 DPKG_EXPORT_BUILDFLAGS = 1
 include /usr/share/dpkg/buildflags.mk
@@ -12,11 +18,7 @@ include /usr/share/dpkg/buildflags.mk
 	dh $@
 
 override_dh_auto_configure:
-	# Debian defines CMAKE_INSTALL_LOCALSTATEDIR as /usr/var, which is wrong.
-	# So until Debian bug 719148 is fixed, do it ourselves.
-	dh_auto_configure -- -DCMAKE_INSTALL_LOCALSTATEDIR="/var" \
-	                     -Denable_tests=off \
-	                     $(NULL)
+	dh_auto_configure -- $(DEB_CMAKE_EXTRA_FLAGS)
 
 override_dh_missing:
 	dh_missing --fail-missing
