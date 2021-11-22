@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
 Uploaders: Mike Gabriel <sunweaver@debian.org>,
  Debian UBports Team <team+ubports@tracker.debian.org>,
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 12),
                cmake,
                cmake-extras (>= 0.10),
                dbus,
