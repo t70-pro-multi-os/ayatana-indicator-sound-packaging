@@ -1,3 +1,9 @@
+ayatana-indicator-sound (22.2.0-2ubports1) UNRELEASED; urgency=medium
+
+  * Merge version 22.2.0-2 from Debian unstable.
+
+ -- Ratchanan Srirattanamet <ratchanan@ubports.com>  Tue, 08 Mar 2022 18:38:33 +0000
+
 ayatana-indicator-sound (22.2.0-2) unstable; urgency=medium
 
   * debian/patches:
