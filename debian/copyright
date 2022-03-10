@@ -49,13 +49,15 @@ Files: .build.yml
  tests/service-mocks/media-player-mpris-mock/org.mpris.MediaPlayer2.xml
  vapi/config.vapi
 Copyright: 2011-2015, Canonical Ltd.
-  2021, Robert Tari
+  2021-2022, Robert Tari
 License: GPL-3
 Comment:
  Assuming same license and copyright holdership as found in the
  project files containing a license header.
 
 Files: config.h.in
+ src/accounts-service-privacy-settings.vala
+ src/accounts-service-sound-settings.vala
  src/bus-watch-namespace.c
  src/bus-watch-namespace.h
  src/main.c
@@ -66,31 +68,19 @@ Files: config.h.in
  src/voip-input-menu-item.h
  src/volume-control.vala
  src/warn-notification.vala
- tests/accounts-service-user.cc
- tests/greeter-list.cc
- tests/gtest-gvariant.h
- tests/indicator-fixture.h
- tests/indicator-test.cc
- tests/media-player-list-mock.vala
- tests/media-player-user.cc
- tests/name-watch-test.cc
- tests/notifications-mock.h
- tests/options-mock.vala
- tests/pa-mock.cpp
- tests/sound-menu.cc
- tests/volume-control-mock.vala
- tests/volume-control-test.cc
- tests/volume-warning-mock.vala
  tests/dbus-types/dbus-action-result.cpp
- tests/dbus-types/dbus-action-result.h
  tests/dbus-types/dbus-types.h
  tests/dbus-types/pulseaudio-volume.cpp
  tests/dbus-types/pulseaudio-volume.h
+ tests/greeter-list.cc
+ tests/gtest-gvariant.h
+ tests/indicator-test.cc
  tests/integration/indicator-sound-test-base.h
- tests/integration/test-indicator.cpp
  tests/integration/utils/dbus-pulse-volume.h
  tests/integration/utils/get-volume.cpp
  tests/integration/utils/set-volume.cpp
+ tests/media-player-list-mock.vala
+ tests/options-mock.vala
  tests/service-mocks/DBusPropertiesNotifier.cpp
  tests/service-mocks/DBusPropertiesNotifier.h
  tests/service-mocks/accounts-mock/AccountsMock.cpp
@@ -99,9 +89,11 @@ Files: config.h.in
  tests/service-mocks/accounts-mock/AccountsServiceSoundMock.h
  tests/service-mocks/accounts-mock/main.cpp
  tests/service-mocks/media-player-mpris-mock/MediaPlayerMprisMock.cpp
- tests/service-mocks/media-player-mpris-mock/MediaPlayerMprisMock.h
  tests/service-mocks/media-player-mpris-mock/main.cpp
  tests/service-mocks/media-player-mpris-mock/player-update.cpp
+ tests/sound-menu.cc
+ tests/volume-control-mock.vala
+ tests/volume-warning-mock.vala
  vapi/bus-watcher.vapi
 Copyright: 2011, Canonical Ltd.
   2013, Canonical Ltd.
@@ -110,12 +102,10 @@ Copyright: 2011, Canonical Ltd.
 License: GPL-3
 
 Files: src/accounts-service-access.vala
- src/accounts-service-privacy-settings.vala
- src/accounts-service-sound-settings.vala
  src/accounts-service-system-sound-settings.vala
  src/accounts-service-user.vala
- src/greeter-broadcast.vala
  src/freedesktop-interfaces.vala
+ src/greeter-broadcast.vala
  src/info-notification.vala
  src/media-player-list-greeter.vala
  src/media-player-list-mpris.vala
@@ -129,12 +119,22 @@ Files: src/accounts-service-access.vala
  src/volume-warning-pulse.vala
  src/volume-warning.vala
  tests/accounts-service-mock.h
- tests/media-player-mock.vala
- tests/notifications-test.cc
+ tests/accounts-service-user.cc
+ tests/dbus-types/dbus-action-result.h
+ tests/indicator-fixture.h
  tests/integration/indicator-sound-test-base.cpp
+ tests/integration/test-indicator.cpp
  tests/integration/utils/dbus-pulse-volume.cpp
+ tests/media-player-mock.vala
+ tests/media-player-user.cc
+ tests/name-watch-test.cc
+ tests/notifications-mock.h
+ tests/notifications-test.cc
+ tests/pa-mock.cpp
  tests/service-mocks/accounts-mock/AccountsDefs.h
  tests/service-mocks/media-player-mpris-mock/MediaPlayerMprisDefs.h
+ tests/service-mocks/media-player-mpris-mock/MediaPlayerMprisMock.h
+ tests/volume-control-test.cc
 Copyright: 2010, Canonical Ltd.
   2010-2015, Canonical Ltd.
   2013, Canonical Ltd.
@@ -143,6 +143,8 @@ Copyright: 2010, Canonical Ltd.
   2015-2016, Canonical Ltd.
   2016, Canonical Ltd.
   2021, Robert Tari
+  2021-2022, Robert Tari
+  2022, Robert Tari
 License: GPL-3
 
 Files: po/ayatana-indicator-sound.pot
@@ -172,16 +174,12 @@ Copyright: 2014, Canonical Ltd.
 License: LGPL-3
 
 Files: tests/integration/test-sound.wav
- tests/integration/Copy*of*test-sound.wav
 Copyright: 2011-2015, Canonical Ltd.
 License: GPL-3
 Comment:
  Assuming same license and copyright holdership as found in the project
  files containing a license header. (This file comes from Canonical Ltd.,
  so omitting Robert Tari as copyright holder).
- .
- The file "Copy of test-sound.wav" is an artifact and will be removed
- in the next upload of ayatana-indicator-sound.
 
 Files: debian/*
 Copyright: 2010-2013, Canonical Ltd.
