@@ -1,3 +1,9 @@
+ayatana-indicator-sound (22.9.0-1ubports1) focal; urgency=medium
+
+  * Merge version 22.9.0-1 from Debian unstable.
+
+ -- Guido Berhoerster <guido+ubports@berhoerster.name>  Thu, 15 Sep 2022 10:01:47 +0200
+
 ayatana-indicator-sound (22.9.0-1) unstable; urgency=medium
 
   * New upstream release.
