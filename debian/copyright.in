@@ -297,7 +297,7 @@ License: UNKNOWN
 
 Files: cmake/FindVala.cmake
  cmake/UseVala.cmake
-Copyright: PÅemysl Janouch 2011
+Copyright: Přemysl Janouch 2011
 License: BSD 2-clause "Simplified" License
  FIXME
 
@@ -340,7 +340,6 @@ License: UNKNOWN
 
 Files: debian/changelog
 Copyright: attributions.
-  changes
 License: UNKNOWN
  FIXME
 
