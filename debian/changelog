@@ -1,3 +1,21 @@
+ayatana-indicator-sound (22.9.1-1ubports1) focal; urgency=medium
+
+  * Merge version 22.9.1-1 from Debian unstable.
+  * debian/ubports.source_location: update for 22.9.1
+  * debian/patches: add patch to fix volume change notification
+    - 1001-src-tests-update-references-to-renamed-notification-hints.patch
+    - https://gitlab.com/ubports/development/core/packaging/ayatana-indicators/ayatana-indicator-sound/-/issues/4
+
+ -- Ratchanan Srirattanamet <ratchanan@ubports.com>  Tue, 17 Jan 2023 20:09:14 +0700
+
+ayatana-indicator-sound (22.9.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/copyright:
+    + Update attributions for debian/.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 02 Jan 2023 07:49:44 +0100
+
 ayatana-indicator-sound (22.9.0-1ubports1) focal; urgency=medium
 
   * Merge version 22.9.0-1 from Debian unstable.
