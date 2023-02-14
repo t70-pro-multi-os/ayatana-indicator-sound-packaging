@@ -1,3 +1,13 @@
+ayatana-indicator-sound (22.9.2-2) unstable; urgency=medium
+
+  * debian/control:
+    + Add to alternative R: lomiri-system-settings.
+  * debian/control:
+    + Switch from ayatana-greeter-session-broadcast to lomiri-greeter-session-
+      broadcast in Suggests: field.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 14 Feb 2023 10:50:59 +0100
+
 ayatana-indicator-sound (22.9.2-1) unstable; urgency=medium
 
   * New upstream release.
