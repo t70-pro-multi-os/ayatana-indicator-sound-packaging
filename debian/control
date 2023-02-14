@@ -54,7 +54,7 @@ Depends: ${shlibs:Depends},
          libglib2.0-bin,
 Recommends: unity-control-center | gnome-control-center | pavucontrol | mate-media | lomiri-system-settings,
             accountsservice,
-Suggests: ayatana-greeter-session-broadcast,
+Suggests: lomiri-greeter-session-broadcast,
 Breaks: indicator-sound,
 Replaces: indicator-sound,
 Description: Ayatana Indicator for managing system sound
