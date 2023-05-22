@@ -1,3 +1,10 @@
+ayatana-indicator-sound (22.9.2-3) unstable; urgency=medium
+
+  * debian/control:
+    + Add pipewire-pulse as alternative D for pulseaudio. (Closes: #1035093).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 22 May 2023 09:51:00 +0200
+
 ayatana-indicator-sound (22.9.2-2) unstable; urgency=medium
 
   * debian/control:
