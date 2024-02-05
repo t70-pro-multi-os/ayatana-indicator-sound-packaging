@@ -14,6 +14,7 @@ Files: .build.yml
  README
  README.md
  data/50-org.ayatana.indicator.sound.AccountsService.pkla
+ data/50-org.ayatana.indicator.sound.AccountsService.rules
  data/CMakeLists.txt
  data/ayatana-indicator-sound.desktop.in
  data/ayatana-indicator-sound.service.in
@@ -57,7 +58,6 @@ Comment:
 
 Files: config.h.in
  src/accounts-service-privacy-settings.vala
- src/accounts-service-sound-settings.vala
  src/bus-watch-namespace.c
  src/bus-watch-namespace.h
  src/main.c
@@ -67,7 +67,6 @@ Files: config.h.in
  src/options.vala
  src/voip-input-menu-item.h
  src/volume-control.vala
- src/warn-notification.vala
  tests/dbus-types/dbus-action-result.cpp
  tests/dbus-types/dbus-types.h
  tests/dbus-types/pulseaudio-volume.cpp
@@ -102,6 +101,7 @@ Copyright: 2011, Canonical Ltd.
 License: GPL-3
 
 Files: src/accounts-service-access.vala
+ src/accounts-service-sound-settings.vala
  src/accounts-service-system-sound-settings.vala
  src/accounts-service-user.vala
  src/freedesktop-interfaces.vala
@@ -118,6 +118,7 @@ Files: src/accounts-service-access.vala
  src/volume-control-pulse.vala
  src/volume-warning-pulse.vala
  src/volume-warning.vala
+ src/warn-notification.vala
  tests/accounts-service-mock.h
  tests/accounts-service-user.cc
  tests/dbus-types/dbus-action-result.h
@@ -144,6 +145,7 @@ Copyright: 2010, Canonical Ltd.
   2016, Canonical Ltd.
   2021, Robert Tari
   2021-2022, Robert Tari
+  2021-2023, Robert Tari
   2022, Robert Tari
 License: GPL-3
 
@@ -183,7 +185,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2010-2013, Canonical Ltd.
-           2020-2023, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+           2020-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or LGPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3
