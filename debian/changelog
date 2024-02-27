@@ -1,3 +1,12 @@
+ayatana-indicator-sound (23.10.3-2) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 1001_systemd-after-pulseaudio-or-pipewire.patch. Assure that sound
+      indicator is launched after pulseaudio or pipewire-pulse. Thanks to
+      Alfred Neumayer for providing this info.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 27 Feb 2024 22:26:29 +0100
+
 ayatana-indicator-sound (23.10.3-1) unstable; urgency=medium
 
   * New upstream release.
