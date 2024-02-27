@@ -1,0 +1,15 @@
+Description: Add pipewire-pulse.service to After= key.
+Author: Alfred Neumayer <dev.beidl@gmail.com>
+Forwarded: https://github.com/AyatanaIndicators/ayatana-indicator-sound/pull/101
+
+--- a/data/ayatana-indicator-sound.service.in
++++ b/data/ayatana-indicator-sound.service.in
+@@ -2,7 +2,7 @@
+ Description=Ayatana Indicator Sound Service
+ PartOf=graphical-session.target
+ PartOf=ayatana-indicators.target
+-After=pulseaudio.service
++After=pipewire-pulse.service pulseaudio.service
+ 
+ [Service]
+ ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/ayatana-indicator-sound/ayatana-indicator-sound-service
