@@ -1,3 +1,10 @@
+ayatana-indicator-sound (23.10.3-3) unstable; urgency=medium
+
+  * debian/control:
+    + Follow Ubuntu and prefer pipewire-pulse over pulseaudio.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 03 Mar 2024 00:41:22 +0100
+
 ayatana-indicator-sound (23.10.3-2) unstable; urgency=medium
 
   * debian/patches:
