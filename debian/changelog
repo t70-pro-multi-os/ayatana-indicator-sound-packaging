@@ -1,8 +1,15 @@
-ayatana-indicator-sound (24.4.0-1) UNRELEASED; urgency=medium
+ayatana-indicator-sound (24.4.0-1) unstable; urgency=medium
 
   * New upstream release.
+  * debian/patches:
+    + Drop 1001_systemd-after-pulseaudio-or-pipewire.patch. Applied upstream.
+  * debian/control:
+    + Bump Standards-Version to 4.7.0. No changes needed.
+  * debian/copyright:
+    + Update auto-generated copyright.in file.
+    + Update copyright attributions.
 
- -- Mike Gabriel <sunweaver@debian.org>  Sun, 28 Apr 2024 20:23:25 +0200
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 28 Apr 2024 20:28:05 +0200
 
 ayatana-indicator-sound (23.10.3-3) unstable; urgency=medium
 
