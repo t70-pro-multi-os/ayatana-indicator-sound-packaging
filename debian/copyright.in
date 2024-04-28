@@ -129,7 +129,9 @@ Files: AUTHORS
  data/org.ayatana.indicator.sound.gschema.xml
  debian/control
  debian/files
+ debian/patches/1001_systemd-after-pulseaudio-or-pipewire.patch
  debian/patches/README
+ debian/patches/series
  debian/rules
  debian/source/format
  debian/upstream/metadata
@@ -274,6 +276,7 @@ Copyright: 2010, Canonical Ltd.
   2021, Robert Tari
   2021-2022, Robert Tari
   2021-2023, Robert Tari
+  2021-2024, Robert Tari
   2022, Robert Tari
   2023, Robert Tari
 License: GPL-3
@@ -336,18 +339,18 @@ License: LGPL-3
  FIXME
 
 Files: ChangeLog
-Copyright: (d3ae99a)
+Copyright: (d3ae99a5)
   Adjust to patch name changes (unity -> lomiri).
   Remove org.ayatana.AccountsService.Sound files
-  Remove org.ayatana.sound.gschema.xml (147d57e)
+  Remove org.ayatana.sound.gschema.xml (147d57e4)
   Update copyright attributions for renamed files.
-  Update from official Debian package. (ac78d2e)
-  header (0552bb3)
-  header (7013122)
-  header (d744a70)
-  header (efb0c09)
-  headers. (2c16abc)
-  headers. (ba6a8e3)
+  Update from official Debian package. (ac78d2e7)
+  header (0552bb39)
+  header (7013122c)
+  header (d744a701)
+  header (efb0c090)
+  headers. (2c16abc4)
+  headers. (ba6a8e3e)
 License: UNKNOWN
  FIXME
 
