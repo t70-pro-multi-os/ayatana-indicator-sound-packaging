@@ -1,3 +1,81 @@
+ayatana-indicator-sound (24.5.0-1ubports1) noble; urgency=medium
+
+  * Merge version 24.5.0-1 from Debian unstable.
+
+ -- Guido Berhoerster <guido+ubports@berhoerster.name>  Wed, 22 May 2024 15:07:46 +0200
+
+ayatana-indicator-sound (24.5.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Wed, 22 May 2024 09:11:49 +0200
+
+ayatana-indicator-sound (24.4.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/patches:
+    + Drop 1001_systemd-after-pulseaudio-or-pipewire.patch. Applied upstream.
+  * debian/control:
+    + Bump Standards-Version to 4.7.0. No changes needed.
+  * debian/copyright:
+    + Update auto-generated copyright.in file.
+    + Update copyright attributions.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 28 Apr 2024 20:28:05 +0200
+
+ayatana-indicator-sound (23.10.3-3) unstable; urgency=medium
+
+  * debian/control:
+    + Follow Ubuntu and prefer pipewire-pulse over pulseaudio.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 03 Mar 2024 00:41:22 +0100
+
+ayatana-indicator-sound (23.10.3-2) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 1001_systemd-after-pulseaudio-or-pipewire.patch. Assure that sound
+      indicator is launched after pulseaudio or pipewire-pulse. Thanks to
+      Alfred Neumayer for providing this info.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 27 Feb 2024 22:26:29 +0100
+
+ayatana-indicator-sound (23.10.3-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Provide policykit .rules file (Closes: #1015156).
+  * debian/control:
+    + Replace systemd by systemd-dev in B-D. (Closes: #1060529).
+  * debian/copyright:
+    + Update auto-generated copyright.in file.
+    + Update copyright attributions.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 05 Feb 2024 15:29:09 +0100
+
+ayatana-indicator-sound (22.9.2-3) unstable; urgency=medium
+
+  * debian/control:
+    + Add pipewire-pulse as alternative D for pulseaudio. (Closes: #1035093).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 22 May 2023 09:51:00 +0200
+
+ayatana-indicator-sound (22.9.2-2) unstable; urgency=medium
+
+  * debian/control:
+    + Add to alternative R: lomiri-system-settings.
+  * debian/control:
+    + Switch from ayatana-greeter-session-broadcast to lomiri-greeter-session-
+      broadcast in Suggests: field.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 14 Feb 2023 10:50:59 +0100
+
+ayatana-indicator-sound (22.9.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/control:
+    + Bump Standards-Version: to 4.6.2. No changes needed.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 17 Jan 2023 15:18:36 +0100
+
 ayatana-indicator-sound (22.9.1-1ubports1) focal; urgency=medium
 
   * Merge version 22.9.1-1 from Debian unstable.
