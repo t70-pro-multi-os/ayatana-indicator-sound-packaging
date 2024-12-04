@@ -1,3 +1,11 @@
+ayatana-indicator-sound (24.5.0-2) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 0001_allow-volume-change-to-unmute-audio.patch. Allow the user to
+      unmute audio via "pumping" up the volume (slider).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Wed, 04 Dec 2024 14:37:23 +0100
+
 ayatana-indicator-sound (24.5.0-1) unstable; urgency=medium
 
   * New upstream release.
