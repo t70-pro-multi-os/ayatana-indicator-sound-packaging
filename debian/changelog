@@ -1,3 +1,9 @@
+ayatana-indicator-sound (24.5.1-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sat, 21 Dec 2024 23:01:34 +0100
+
 ayatana-indicator-sound (24.5.0-2) unstable; urgency=medium
 
   * debian/patches:
