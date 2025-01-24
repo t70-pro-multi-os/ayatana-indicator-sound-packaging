@@ -1,3 +1,12 @@
+ayatana-indicator-sound (24.5.1-2) unstable; urgency=medium
+
+  * debian/control:
+    + Move from R: to S: <desktop>-(control-center|system-settings) packages
+      (also: accountsservice). These should be pulled-in via the desktop
+      environments where AyatanaIndicators get used.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 24 Jan 2025 10:52:44 +0100
+
 ayatana-indicator-sound (24.5.1-1) unstable; urgency=medium
 
   * New upstream release.
