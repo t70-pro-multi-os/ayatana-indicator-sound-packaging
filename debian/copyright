@@ -13,7 +13,6 @@ Files: .build.yml
  NEWS.Canonical
  README
  README.md
- data/50-org.ayatana.indicator.sound.AccountsService.pkla
  data/50-org.ayatana.indicator.sound.AccountsService.rules
  data/CMakeLists.txt
  data/ayatana-indicator-sound.desktop.in
@@ -186,7 +185,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2010-2013, Canonical Ltd.
-           2020-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+           2020-2025, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or LGPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3
