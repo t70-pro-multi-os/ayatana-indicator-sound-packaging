@@ -1,9 +1,11 @@
-ayatana-indicator-sound (24.5.2-1) UNRELEASED; urgency=medium
+ayatana-indicator-sound (24.5.2-1) unstable; urgency=medium
 
   * New upstream release.
     - Drop obsolete .pkla file. (Closes: #1093062).
+  * debian/copyright:
+    + Update copyright attributions.
 
- -- Mike Gabriel <sunweaver@debian.org>  Sun, 23 Feb 2025 16:23:18 +0100
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 23 Feb 2025 16:25:36 +0100
 
 ayatana-indicator-sound (24.5.1-2) unstable; urgency=medium
 
