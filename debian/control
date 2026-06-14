@@ -41,8 +41,8 @@ Build-Depends: debhelper-compat (= 13),
 Standards-Version: 4.7.4
 Rules-Requires-Root: no
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound
-Vcs-Git: https://salsa.debian.org/debian-ayatana-team/ayatana-indicator-sound.git
-Vcs-Browser: https://salsa.debian.org/debian-edu-ayatana-team/ayatana-indicator-sound
+Vcs-Git: https://gitlab.com/ubports/development/core/packaging/ayatana-indicators/ayatana-indicator-sound.git
+Vcs-Browser: https://gitlab.com/ubports/development/core/packaging/ayatana-indicators/ayatana-indicator-sound
 
 Package: ayatana-indicator-sound
 Architecture: any
