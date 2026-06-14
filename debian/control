@@ -3,7 +3,7 @@ Section: misc
 Maintainer: UBports Developers <developers@ubports.com>
 Uploaders: Mike Gabriel <sunweaver@debian.org>,
  Debian UBports Team <team+ubports@tracker.debian.org>,
-Build-Depends: debhelper-compat (= 12),
+Build-Depends: debhelper-compat (= 13),
                cmake,
                cmake-extras (>= 0.10),
                dbus,
