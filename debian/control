@@ -1,6 +1,6 @@
 Source: ayatana-indicator-sound
 Section: misc
-Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Maintainer: UBports Developers <developers@ubports.com>
 Uploaders: Mike Gabriel <sunweaver@debian.org>,
  Debian UBports Team <team+ubports@tracker.debian.org>,
 Build-Depends: debhelper-compat (= 12),
