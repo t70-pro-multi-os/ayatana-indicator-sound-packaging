@@ -48,7 +48,6 @@ Files: po/am.po
  po/hu.po
  po/hy.po
  po/ia.po
- po/id.po
  po/is.po
  po/it.po
  po/ja.po
@@ -78,7 +77,6 @@ Files: po/am.po
  po/pl.po
  po/ps.po
  po/pt.po
- po/ro.po
  po/ru.po
  po/sa.po
  po/sc.po
@@ -118,7 +116,6 @@ Files: AUTHORS
  NEWS.Canonical
  README.md
  cmake/COPYING-CMAKE-SCRIPTS
- data/50-org.ayatana.indicator.sound.AccountsService.pkla
  data/50-org.ayatana.indicator.sound.AccountsService.rules
  data/CMakeLists.txt
  data/ayatana-indicator-sound.desktop.in
@@ -129,9 +126,7 @@ Files: AUTHORS
  data/org.ayatana.indicator.sound.gschema.xml
  debian/control
  debian/files
- debian/patches/1001_systemd-after-pulseaudio-or-pipewire.patch
  debian/patches/README
- debian/patches/series
  debian/rules
  debian/source/format
  debian/upstream/metadata
@@ -319,12 +314,12 @@ Copyright: 2010, Canonical Ltd.
   2017, THE PACKAGE'S COPYRIGHT HOLDER
   holdership as found in the
   holdership as found in the project
-License: BSD-2-clause and/or BSD-3-clause and/or BSD-3-clause and/or GPL-3 and/or LGPL-3
+License: BSD-2-clause and/or BSD-3-clause and/or GPL-3 and/or LGPL-3
  FIXME
 
 Files: src/main.c
 Copyright: 2015, Canonical Ltd.
-  2023, Robert Tari <robert@tari.in>
+  2023-2024, Robert Tari <robert@tari.in>
 License: GPL-3
  FIXME
 
@@ -339,18 +334,18 @@ License: LGPL-3
  FIXME
 
 Files: ChangeLog
-Copyright: (d3ae99a5)
+Copyright: (d3ae99a)
   Adjust to patch name changes (unity -> lomiri).
   Remove org.ayatana.AccountsService.Sound files
-  Remove org.ayatana.sound.gschema.xml (147d57e4)
+  Remove org.ayatana.sound.gschema.xml (147d57e)
   Update copyright attributions for renamed files.
-  Update from official Debian package. (ac78d2e7)
-  header (0552bb39)
-  header (7013122c)
-  header (d744a701)
-  header (efb0c090)
-  headers. (2c16abc4)
-  headers. (ba6a8e3e)
+  Update from official Debian package. (ac78d2e)
+  header (0552bb3)
+  header (7013122)
+  header (d744a70)
+  header (efb0c09)
+  headers. (2c16abc)
+  headers. (ba6a8e3)
 License: UNKNOWN
  FIXME
 
@@ -402,9 +397,21 @@ Copyright: 2017, THE PACKAGE'S COPYRIGHT HOLDER
 License: UNKNOWN
  FIXME
 
+Files: po/id.po
+Copyright: 2017, THE PACKAGE'S COPYRIGHT HOLDER
+  pengguna mencoba mengatur "
+License: UNKNOWN
+ FIXME
+
 Files: po/pt_BR.po
 Copyright: 2017, THE PACKAGE'S COPYRIGHT HOLDER
   se o usuário tentar "
+License: UNKNOWN
+ FIXME
+
+Files: po/ro.po
+Copyright: 2017, THE PACKAGE'S COPYRIGHT HOLDER
+  utilizatorul încearcă să ajusteze volumul "
 License: UNKNOWN
  FIXME
 
