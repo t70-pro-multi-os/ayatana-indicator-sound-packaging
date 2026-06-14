@@ -1,6 +1,5 @@
 Source: ayatana-indicator-sound
 Section: misc
-Priority: optional
 Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
 Uploaders: Mike Gabriel <sunweaver@debian.org>,
  Debian UBports Team <team+ubports@tracker.debian.org>,
@@ -39,7 +38,7 @@ Build-Depends: debhelper-compat (= 12),
                qtdeclarative5-dev,
                qtdeclarative5-dev-tools,
                systemd-dev [linux-any],
-Standards-Version: 4.7.0
+Standards-Version: 4.7.4
 Rules-Requires-Root: no
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound
 Vcs-Git: https://salsa.debian.org/debian-ayatana-team/ayatana-indicator-sound.git
