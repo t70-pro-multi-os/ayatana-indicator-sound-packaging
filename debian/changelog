@@ -1,3 +1,15 @@
+ayatana-indicator-sound (24.5.3-1ubports1) UNRELEASED; urgency=medium
+
+  * debian/patches: Drop 0001-info-notification-Check-for-server-caps-*.
+  * debian/copyright.in: Drop from UBports packaging repository.
+  * debian/control:
+    + Set Maintainer for UBports packaging repository.
+    + Bump debhelper compat level to v13.
+    + Set Vcs-* fields for UBports packaging repository.
+    + Explain Depends different from Debian.
+
+ -- Grzegorz Szymaszek <gszymaszek@short.pl>  Mon, 15 Jun 2026 07:23:03 +0200
+
 ayatana-indicator-sound (24.5.3-1) unstable; urgency=medium
 
   * New upstream release.
