@@ -48,6 +48,8 @@ Package: ayatana-indicator-sound
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends},
+# in Debian pipewire-pulse is preferred over pulseaudio; Ubuntu Touch
+# hard-depends on pulseaudio and its module to utilize Android Audio HAL
          pulseaudio | pipewire-pulse,
          ayatana-indicator-common (>= 0.8.0),
          libglib2.0-bin,
