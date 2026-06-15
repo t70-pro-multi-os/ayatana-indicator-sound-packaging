@@ -13,7 +13,6 @@ Files: .build.yml
  NEWS.Canonical
  README
  README.md
- data/50-org.ayatana.indicator.sound.AccountsService.pkla
  data/50-org.ayatana.indicator.sound.AccountsService.rules
  data/CMakeLists.txt
  data/ayatana-indicator-sound.desktop.in
@@ -148,6 +147,7 @@ Copyright: 2010, Canonical Ltd.
   2021-2023, Robert Tari
   2021-2024, Robert Tari
   2022, Robert Tari
+  2023-2024, Robert Tari <robert@tari.in>
 License: GPL-3
 
 Files: po/ayatana-indicator-sound.pot
@@ -186,7 +186,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2010-2013, Canonical Ltd.
-           2020-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+           2020-2026, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or LGPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3

@@ -1,9 +1,66 @@
+ayatana-indicator-sound (24.5.3-1ubports1) UNRELEASED; urgency=medium
+
+  * debian/patches: Drop 0001-info-notification-Check-for-server-caps-*.
+  * debian/copyright.in: Drop from UBports packaging repository.
+  * debian/control:
+    + Set Maintainer for UBports packaging repository.
+    + Bump debhelper compat level to v13.
+    + Set Vcs-* fields for UBports packaging repository.
+    + Explain Depends different from Debian.
+
+ -- Grzegorz Szymaszek <gszymaszek@short.pl>  Mon, 15 Jun 2026 07:23:03 +0200
+
+ayatana-indicator-sound (24.5.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/control:
+    + Drop Priority: field, bump Standards-Version: to 4.7.4.
+  * debian/copyright:
+    + Update auto-generated copyright.in file.
+    + Update copyright attributions.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 14 Jun 2026 22:05:56 +0200
+
+ayatana-indicator-sound (24.5.2-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Drop obsolete .pkla file. (Closes: #1093062).
+  * debian/copyright:
+    + Update copyright attributions.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 23 Feb 2025 16:25:36 +0100
+
+ayatana-indicator-sound (24.5.1-2) unstable; urgency=medium
+
+  * debian/control:
+    + Move from R: to S: <desktop>-(control-center|system-settings) packages
+      (also: accountsservice). These should be pulled-in via the desktop
+      environments where AyatanaIndicators get used.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 24 Jan 2025 10:52:44 +0100
+
+ayatana-indicator-sound (24.5.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/patches:
+    + Drop 0001_allow-volume-change-to-unmute-audio.patch. Applied upstream.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sat, 21 Dec 2024 23:02:24 +0100
+
 ayatana-indicator-sound (24.5.0-1ubports2) noble; urgency=medium
 
   * debian/patches:
     + Add 0001-info-notification-Check-for-server-caps-continuously.patch
 
  -- Marius Gripsgard <marius@ubports.com>  Sat, 21 Dec 2024 14:24:32 +0000
+
+ayatana-indicator-sound (24.5.0-2) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 0001_allow-volume-change-to-unmute-audio.patch. Allow the user to
+      unmute audio via "pumping" up the volume (slider).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Wed, 04 Dec 2024 14:37:23 +0100
 
 ayatana-indicator-sound (24.5.0-1ubports1) noble; urgency=medium
 

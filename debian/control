@@ -1,10 +1,9 @@
 Source: ayatana-indicator-sound
 Section: misc
-Priority: optional
-Maintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>
+Maintainer: UBports Developers <developers@ubports.com>
 Uploaders: Mike Gabriel <sunweaver@debian.org>,
  Debian UBports Team <team+ubports@tracker.debian.org>,
-Build-Depends: debhelper-compat (= 12),
+Build-Depends: debhelper-compat (= 13),
                cmake,
                cmake-extras (>= 0.10),
                dbus,
@@ -39,22 +38,24 @@ Build-Depends: debhelper-compat (= 12),
                qtdeclarative5-dev,
                qtdeclarative5-dev-tools,
                systemd-dev [linux-any],
-Standards-Version: 4.7.0
+Standards-Version: 4.7.4
 Rules-Requires-Root: no
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound
-Vcs-Git: https://salsa.debian.org/debian-ayatana-team/ayatana-indicator-sound.git
-Vcs-Browser: https://salsa.debian.org/debian-edu-ayatana-team/ayatana-indicator-sound
+Vcs-Git: https://gitlab.com/ubports/development/core/packaging/ayatana-indicators/ayatana-indicator-sound.git
+Vcs-Browser: https://gitlab.com/ubports/development/core/packaging/ayatana-indicators/ayatana-indicator-sound
 
 Package: ayatana-indicator-sound
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends},
+# in Debian pipewire-pulse is preferred over pulseaudio; Ubuntu Touch
+# hard-depends on pulseaudio and its module to utilize Android Audio HAL
          pulseaudio | pipewire-pulse,
          ayatana-indicator-common (>= 0.8.0),
          libglib2.0-bin,
-Recommends: unity-control-center | gnome-control-center | pavucontrol | mate-media | lomiri-system-settings,
-            accountsservice,
-Suggests: lomiri-greeter-session-broadcast,
+Suggests: unity-control-center | gnome-control-center | pavucontrol | mate-media | lomiri-system-settings,
+          accountsservice,
+          lomiri-greeter-session-broadcast,
 Breaks: indicator-sound,
 Replaces: indicator-sound,
 Description: Ayatana Indicator for managing system sound
