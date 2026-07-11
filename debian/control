@@ -44,7 +44,6 @@ Build-Depends:
 Vcs-Browser: https://salsa.debian.org/debian-edu-ayatana-team/ayatana-indicator-sound
 Vcs-Git: https://salsa.debian.org/debian-ayatana-team/ayatana-indicator-sound.git
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound
-Rules-Requires-Root: no
 
 Package: ayatana-indicator-sound
 Architecture: any
