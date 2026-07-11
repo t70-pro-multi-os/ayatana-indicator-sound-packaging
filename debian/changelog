@@ -1,3 +1,14 @@
+ayatana-indicator-sound (24.5.3-2) unstable; urgency=medium
+
+  * Team upload
+  * Add lintian override for use of get-orig-source
+  * Install NEWS and README.md
+  * Mark some Build-Depends as only needed for build tests
+  * Remove unnecessary Build-Depends: libgirepository1.0-dev (Closes: #1118791)
+  * Use Build-Depends: dbus-daemon instead of dbus (Closes: #1122545)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 18:10:55 +0200
+
 ayatana-indicator-sound (24.5.3-1) unstable; urgency=medium
 
   * New upstream release.
