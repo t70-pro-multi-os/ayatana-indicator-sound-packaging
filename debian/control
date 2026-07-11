@@ -20,7 +20,6 @@ Build-Depends:
  libayatana-common-dev,
  libdbustest1-dev,
  libgee-0.8-dev,
- libgirepository1.0-dev,
  libglib2.0-dev,
  libgmenuharness-dev,
  libgtest-dev,
