@@ -11,7 +11,7 @@ override_dh_auto_configure:
 	dh_auto_configure -- \
 		-DCMAKE_INSTALL_LOCALSTATEDIR="/var" \
 		-DENABLE_LOMIRI_FEATURES=ON \
-		-DENABLE_TESTS==$(if $(filter nocheck,$(DEB_BUILD_OPTIONS)),OFF,ON) \
+		-DENABLE_TESTS=$(if $(filter nocheck,$(DEB_BUILD_OPTIONS)),OFF,ON) \
 		-DENABLE_COVERAGE=OFF \
     $(NULL)
 
