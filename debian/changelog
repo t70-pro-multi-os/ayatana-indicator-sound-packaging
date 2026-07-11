@@ -1,3 +1,10 @@
+ayatana-indicator-sound (24.5.3-3) unstable; urgency=medium
+
+  * Team upload
+  * Fix Vcs-Browser link (Closes: #1131259)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 18:15:37 +0200
+
 ayatana-indicator-sound (24.5.3-2) unstable; urgency=medium
 
   * Team upload
