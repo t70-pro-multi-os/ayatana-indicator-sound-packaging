@@ -1,0 +1,42 @@
+From f9d772de900c82299a120b03c9d53fc32182355c Mon Sep 17 00:00:00 2001
+From: azkali <a.ffcc7@gmail.com>
+Date: Thu, 13 Aug 2026 16:08:24 +0700
+Subject: [PATCH] src/service.vala: Use a larger volume step for the voice call
+ stream
+
+Voice call volume is applied by telephony hardware in a small number of
+coarse gain steps (7 on MTK, similar elsewhere), so the regular 2% step
+rarely crosses a step boundary and volume keys appear to do nothing
+during calls. Scroll the phone stream in steps large enough to always
+cross one.
+---
+ src/service.vala | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/src/service.vala b/src/service.vala
+index fdc27fd..81e8e71 100644
+--- a/src/service.vala
++++ b/src/service.vala
+@@ -214,6 +214,7 @@ public class IndicatorSound.Service: Object {
+     private AccountsServiceAccess _accounts_service_access;
+ 
+     const double volume_step_percentage = 0.02;
++    const double phone_volume_step_percentage = 1.0 / 6;
+ 
+     private void activate_scroll_action (SimpleAction action, Variant? param) {
+         int direction = param.get_int32(); // positive for up, negative for down
+@@ -224,7 +225,10 @@ public class IndicatorSound.Service: Object {
+                 ? VolumeWarning.Key.VOLUME_UP
+                 : VolumeWarning.Key.VOLUME_DOWN);
+         } else {
+-            double delta = volume_step_percentage * direction;
++            double step = volume_control.active_stream == VolumeControl.Stream.PHONE
++                ? phone_volume_step_percentage
++                : volume_step_percentage;
++            double delta = step * direction;
+             double v = volume_control.volume.volume + delta;
+ 
+             if (v > 0.0 && volume_control.mute == true)
+-- 
+2.55.0
+
