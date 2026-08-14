@@ -1,3 +1,40 @@
+ayatana-indicator-sound (24.5.3-4ubports1) unstable; urgency=medium
+
+  * Merge with Debian. Remaining changes:
+    - Add debian/ubports.source_location and debian/Jenkinsfile
+    - Remove debian/copyright.in and debian/salsa-ci.yml
+    - debian/control:
+      + Set Maintainer for UBports packaging repository
+      + Set Vcs-* fields for UBports packaging repository
+      + Prefer pulseaudio over pipewire-pulse and explain why
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 19:05:38 +0200
+
+atana-indicator-sound (24.5.3-4) unstable; urgency=medium
+
+  * Opt into Salsa CI
+  * Build with debhelper compat 13
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 19:04:57 +0200
+
+ayatana-indicator-sound (24.5.3-3) unstable; urgency=medium
+
+  * Team upload
+  * Fix Vcs-Browser link (Closes: #1131259)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 18:15:37 +0200
+
+ayatana-indicator-sound (24.5.3-2) unstable; urgency=medium
+
+  * Team upload
+  * Add lintian override for use of get-orig-source
+  * Install NEWS and README.md
+  * Mark some Build-Depends as only needed for build tests
+  * Remove unnecessary Build-Depends: libgirepository1.0-dev (Closes: #1118791)
+  * Use Build-Depends: dbus-daemon instead of dbus (Closes: #1122545)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 11 Jul 2026 18:10:55 +0200
+
 ayatana-indicator-sound (24.5.3-1ubports1) UNRELEASED; urgency=medium
 
   * debian/patches: Drop 0001-info-notification-Check-for-server-caps-*.
@@ -47,13 +84,6 @@ ayatana-indicator-sound (24.5.1-1) unstable; urgency=medium
 
  -- Mike Gabriel <sunweaver@debian.org>  Sat, 21 Dec 2024 23:02:24 +0100
 
-ayatana-indicator-sound (24.5.0-1ubports2) noble; urgency=medium
-
-  * debian/patches:
-    + Add 0001-info-notification-Check-for-server-caps-continuously.patch
-
- -- Marius Gripsgard <marius@ubports.com>  Sat, 21 Dec 2024 14:24:32 +0000
-
 ayatana-indicator-sound (24.5.0-2) unstable; urgency=medium
 
   * debian/patches:
@@ -61,6 +91,13 @@ ayatana-indicator-sound (24.5.0-2) unstable; urgency=medium
       unmute audio via "pumping" up the volume (slider).
 
  -- Mike Gabriel <sunweaver@debian.org>  Wed, 04 Dec 2024 14:37:23 +0100
+
+ayatana-indicator-sound (24.5.0-1ubports2) noble; urgency=medium
+
+  * debian/patches:
+    + Add 0001-info-notification-Check-for-server-caps-continuously.patch
+
+ -- Marius Gripsgard <marius@ubports.com>  Sat, 21 Dec 2024 14:24:32 +0000
 
 ayatana-indicator-sound (24.5.0-1ubports1) noble; urgency=medium
 
