@@ -38,7 +38,9 @@ ayatana-indicator-sound (24.5.3-2) unstable; urgency=medium
 ayatana-indicator-sound (24.5.3-1ubports1) UNRELEASED; urgency=medium
 
   * debian/patches: Drop 0001-info-notification-Check-for-server-caps-*.
-  * debian/patches: Use a larger volume step for the voice call stream.
+  * debian/patches: Use hardware-sized volume steps for the voice call
+    stream, read at runtime from the sink property advertised by
+    pulseaudio-modules-droid (1/6 fallback).
   * debian/copyright.in: Drop from UBports packaging repository.
   * debian/control:
     + Set Maintainer for UBports packaging repository.
