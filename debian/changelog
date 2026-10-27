@@ -1,3 +1,11 @@
+ayatana-indicator-sound (24.5.3-4ubports2) UNRELEASED; urgency=medium
+
+  * debian/patches: Clear notification hints before updating the volume
+    notification, so the icon passed as image-path hint by libnotify >= 0.8.4
+    is not dropped.
+
+ -- Marius Gripsgard <marius@ubports.com>  Sun, 25 Oct 2026 00:54:46 +0200
+
 ayatana-indicator-sound (24.5.3-4ubports1) unstable; urgency=medium
 
   * Merge with Debian. Remaining changes:
