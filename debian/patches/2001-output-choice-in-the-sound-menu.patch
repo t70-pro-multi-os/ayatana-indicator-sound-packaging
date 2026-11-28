@@ -17,7 +17,7 @@ Forwarded: no
 Last-Update: 2026-11-28
 ---
 diff --git a/src/service.vala b/src/service.vala
-index 33980f6..62b9972 100644
+index 33980f6..3ad765f 100644
 --- a/src/service.vala
 +++ b/src/service.vala
 @@ -97,6 +97,7 @@ public class IndicatorSound.Service: Object {
@@ -28,41 +28,50 @@ index 33980f6..62b9972 100644
  
          this.menus = new HashTable<string, SoundMenu> (str_hash, str_equal);
          this.menus.insert ("desktop_greeter", new SoundMenu (null, SoundMenu.DisplayFlags.SHOW_MUTE | SoundMenu.DisplayFlags.HIDE_PLAYERS | SoundMenu.DisplayFlags.GREETER_PLAYERS));
-@@ -116,6 +117,15 @@ public class IndicatorSound.Service: Object {
+@@ -116,6 +117,9 @@ public class IndicatorSound.Service: Object {
              this.volume_control.active_output_changed.connect (menu.update_volume_slider);
          });
  
-+        this.volume_control.outputs_changed.connect (() => {
-+            var outputs = this.volume_control.outputs ();
-+            this.menus.@foreach ( (profile, menu) => {
-+                if (profile == "phone" || profile == "desktop")
-+                    menu.update_outputs (outputs);
-+            });
-+        });
-+        this.volume_control.outputs_changed ();
++        this.volume_control.outputs_changed.connect (this.update_output_menus);
++        this.update_output_menus ();
 +
          this.menus.@foreach ( (profile, menu) => {
              menu.last_player_updated.connect ((player_id) => {
                  this._accounts_service_access.last_running_player = player_id;
-@@ -382,6 +392,23 @@ public class IndicatorSound.Service: Object {
+@@ -382,6 +386,38 @@ public class IndicatorSound.Service: Object {
      }
  
      SimpleAction mute_action;
 +    /* The output in use, as the target of the menu's output radio items;
-+     * activating one sends the sound there. */
++     * activating one sends the sound there. Handlers are methods, not
++     * closures over the action, which would keep the service alive from
++     * the volume control's signal. */
++    SimpleAction output_action;
++
 +    Action create_output_action () {
-+        var action = new SimpleAction.stateful ("output", VariantType.STRING,
-+                                                new Variant.string (this.volume_control.active_output_id ()));
++        this.output_action = new SimpleAction.stateful ("output", VariantType.STRING,
++                                                        new Variant.string (this.volume_control.active_output_id ()));
++        this.output_action.activate.connect (this.activate_output);
++        this.volume_control.outputs_changed.connect (this.update_output_action);
++        return this.output_action;
++    }
 +
-+        action.activate.connect ((a, param) => {
-+            if (param != null)
-+                this.volume_control.select_output (param.get_string ());
-+        });
-+        this.volume_control.outputs_changed.connect (() => {
-+            action.set_state (new Variant.string (this.volume_control.active_output_id ()));
-+        });
++    void update_output_menus () {
++        var outputs = this.volume_control.outputs ();
++        foreach (var profile in new string[] { "phone", "desktop" }) {
++            var menu = this.menus.lookup (profile);
++            if (menu != null)
++                menu.update_outputs (outputs);
++        }
++    }
 +
-+        return action;
++    void activate_output (SimpleAction action, Variant? param) {
++        if (param != null)
++            this.volume_control.select_output (param.get_string ());
++    }
++
++    void update_output_action () {
++        this.output_action.set_state (new Variant.string (this.volume_control.active_output_id ()));
 +    }
 +
      Action create_mute_action () {

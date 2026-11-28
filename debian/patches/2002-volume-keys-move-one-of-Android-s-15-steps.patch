@@ -11,10 +11,10 @@ Forwarded: no
 Last-Update: 2026-11-28
 ---
 diff --git a/src/service.vala b/src/service.vala
-index 62b9972..319583d 100644
+index 3ad765f..c7b6528 100644
 --- a/src/service.vala
 +++ b/src/service.vala
-@@ -223,7 +223,19 @@ public class IndicatorSound.Service: Object {
+@@ -217,7 +217,19 @@ public class IndicatorSound.Service: Object {
      private IndicatorSound.InfoNotification _info_notification = new IndicatorSound.InfoNotification();
      private AccountsServiceAccess _accounts_service_access;
  
@@ -35,7 +35,7 @@ index 62b9972..319583d 100644
      const double fallback_phone_volume_step_percentage = 1.0 / 6;
  
      /* Voice call volume is applied by telephony hardware in a small number of
-@@ -246,11 +258,11 @@ public class IndicatorSound.Service: Object {
+@@ -240,11 +252,11 @@ public class IndicatorSound.Service: Object {
                  ? VolumeWarning.Key.VOLUME_UP
                  : VolumeWarning.Key.VOLUME_DOWN);
          } else {
