@@ -1,3 +1,12 @@
+ayatana-indicator-sound (24.5.3-4ubports2+t70pro1) unstable; urgency=medium
+
+  * d/patches: output choice in the sound menu (T70 Pro). Radio items for
+    each output that can be played to now (speaker, wired or USB
+    headphones, Bluetooth devices), as Android's volume panel has; choosing
+    one makes it the default sink and active port.
+
+ -- t70 build <build@localhost>  Sat, 28 Nov 2026 11:29:58 +0900
+
 ayatana-indicator-sound (24.5.3-4ubports2) UNRELEASED; urgency=medium
 
   * debian/patches: Clear notification hints before updating the volume
