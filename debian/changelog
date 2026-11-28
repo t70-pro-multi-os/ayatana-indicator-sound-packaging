@@ -4,6 +4,8 @@ ayatana-indicator-sound (24.5.3-4ubports2+t70pro1) unstable; urgency=medium
     each output that can be played to now (speaker, wired or USB
     headphones, Bluetooth devices), as Android's volume panel has; choosing
     one makes it the default sink and active port.
+  * d/patches: volume keys move one of Android's 15 volume steps, the
+    levels of the stock gain table, instead of 2 %.
 
  -- t70 build <build@localhost>  Sat, 28 Nov 2026 11:29:58 +0900
 
