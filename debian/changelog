@@ -1,3 +1,12 @@
+ayatana-indicator-sound (24.5.3-4ubports2+t70pro3) unstable; urgency=medium
+
+  * debian/patches: 2004-apps-in-the-sound-menu.patch: the apps playing,
+    each with a slider of its own volume (shared with Settings > Sound
+    through app-volumes) and a mute switch, below the volume slider and the
+    output choice of the phone and desktop menus.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 17:30:00 +0900
+
 ayatana-indicator-sound (24.5.3-4ubports2+t70pro2) unstable; urgency=medium
 
   * d/patches: streams outside Ubuntu Touch's four roles follow their
