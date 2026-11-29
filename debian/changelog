@@ -1,3 +1,18 @@
+ayatana-indicator-sound (24.5.3-4ubports2+t70pro4) unstable; urgency=medium
+
+  * debian/patches: 2005-kinds-and-named-apps-in-the-sound-menu.patch:
+    a slider for each kind of sound in the phone and desktop menus, as
+    Android's volume panel has: media, ringtone and notifications, alarms,
+    and calls during a call, on the same module-stream-restore role
+    entries Settings > Sound sets. The apps section has a heading and only
+    sliders, the app's icon at the start turning it down; no mute rows.
+    Apps are named from the APP_ID lomiri-app-launch gave them, their
+    confinement, application.id, binary or a desktop entry of their name or
+    window class; media-hub's stream is named after the player playing
+    ("Media" when none is), Waydroid's "Android (Waydroid)" with its icon.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 23:50:00 +0900
+
 ayatana-indicator-sound (24.5.3-4ubports2+t70pro3) unstable; urgency=medium
 
   * debian/patches: 2004-apps-in-the-sound-menu.patch: the apps playing,
