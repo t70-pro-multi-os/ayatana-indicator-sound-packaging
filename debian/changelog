@@ -1,3 +1,14 @@
+ayatana-indicator-sound (24.5.3-4ubports2+t70pro5) unstable; urgency=medium
+
+  * debian/patches: 2006-volume-keys-move-media-unless-a-ringtone-alarm-or-
+    call-sounds.patch: the volume keys move media, as on Android, unless a
+    ringtone or notification (alert role), an alarm or a call is sounding;
+    upstream moved the ringtone whenever nothing of the four roles played.
+    The volume OSD names the stream it moved and where it plays
+    ("Media (Speakers)"), with the sound menu's translated names.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 20:45:00 +0900
+
 ayatana-indicator-sound (24.5.3-4ubports2+t70pro4) unstable; urgency=medium
 
   * debian/patches: 2005-kinds-and-named-apps-in-the-sound-menu.patch:
