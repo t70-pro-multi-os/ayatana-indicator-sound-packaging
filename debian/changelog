@@ -1,3 +1,9 @@
+ayatana-indicator-sound (24.5.3-4ubports2+t70pro6) unstable; urgency=medium
+
+  * Apply media and app volume to streams with a custom restore ID.
+
+ -- T70 Pro build <build@localhost>  Wed, 02 Dec 2026 22:00:27 +0900
+
 ayatana-indicator-sound (24.5.3-4ubports2+t70pro5) unstable; urgency=medium
 
   * debian/patches: 2006-volume-keys-move-media-unless-a-ringtone-alarm-or-

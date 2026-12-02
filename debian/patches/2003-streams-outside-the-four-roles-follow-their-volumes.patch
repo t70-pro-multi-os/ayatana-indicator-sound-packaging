@@ -111,7 +111,7 @@ index 31c0e19..537263c 100644
  
                  yield _pconn.call ("org.PulseAudio.Core1", "/org/pulseaudio/core1",
                          "org.PulseAudio.Core1", "ListenForSignal",
-@@ -486,6 +531,197 @@ public class VolumeControlPulse : VolumeControl
+@@ -486,6 +531,198 @@ public class VolumeControlPulse : VolumeControl
              return;
  
          add_sink_input_into_list (i);
@@ -169,15 +169,16 @@ index 31c0e19..537263c 100644
 +    }
 +
 +    /* A stream's volume: its base role's, scaled by its app's own volume.
-+     * A stream of a role whose entry module-stream-restore keeps (the four
-+     * roles and the derived ones) has it from there already, unless its app
-+     * has its own volume; a call's stream is left alone. */
++     * PulseAudio updates streams with the role entry itself. An app can
++     * override its restore ID (as Firefox does), so apply those separately.
++     * A call's stream is left alone. */
 +    private void apply_follow_volume (Context c, SinkInputInfo i)
 +    {
 +        unowned string? role = i.proplist.gets (Proplist.PROP_MEDIA_ROLE);
 +        if (role == "phone" || i.has_volume == 0 || i.volume_writable == 0)
 +            return;
-+        bool kept = role != null && (role in _valid_roles || role in _derived_alert_roles || role in _derived_multimedia_roles);
++        bool kept = role != null && (role in _valid_roles || role in _derived_alert_roles || role in _derived_multimedia_roles)
++            && i.proplist.gets ("module-stream-restore.id") == "sink-input-by-media-role:" + role;
 +        double factor = app_factor (app_key_of (i.proplist));
 +        if (kept && factor >= 1.0)
 +            return;
@@ -309,7 +310,7 @@ index 31c0e19..537263c 100644
      }
  
      private void handle_changed_sink_input_cb (Context c, SinkInputInfo? i, int eol)
-@@ -981,6 +1217,8 @@ public class VolumeControlPulse : VolumeControl
+@@ -981,6 +1218,8 @@ public class VolumeControlPulse : VolumeControl
              /* Restore volume and update default entry */
              update_active_sink_input.begin (-1);
              _pulse_use_stream_restore = true;
